@@ -66,3 +66,4 @@ Your MOTD should now display as the banner you created.
 ---
 
 ## any issue including not just the generator but the main plugin [BannerMOTD on Modrinth](https://modrinth.com/project/bannermotd) can be made here!
+## you can [support with donation at ko-fi](https://ko-fi.com/jirka086)
